@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "yellowmc.aternos.me",
+    "port": 43634,
     "version": "1.21.1"
   },
   "position": {
